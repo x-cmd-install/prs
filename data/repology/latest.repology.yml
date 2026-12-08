@@ -1,5 +1,5 @@
-- repo: debian_unstable
-  subrepo: sid/main
+- repo: raspbian_testing
+  subrepo: main
   srcname: prs
   binnames:
     - prs
@@ -11,19 +11,15 @@
     - werdahias@debian.org
   categories:
     - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: prs
-  binnames:
-    - prs
+- repo: scoop
+  subrepo: main
+  binname: prs
   visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-9
+  version: 0.5.1
+  origversion: null
   status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - misc
+  licenses:
+    - GPL-3.0-only
 - repo: aur
   srcname: prs
   binname: prs
@@ -49,6 +45,19 @@
     - timvisee@aur
   licenses:
     - GPL3
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-3
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - universe/misc
 - repo: debian_13
   subrepo: trixie/main
   srcname: prs
@@ -64,6 +73,32 @@
     - misc
 - repo: debian_14
   subrepo: forky/main
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-9
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - misc
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-9
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: prs
   binnames:
     - prs
@@ -155,6 +190,18 @@
   licenses:
     - LGPL-3.0-only
     - GPL-3.0-only
+- repo: nix_stable_26_11
+  srcname: prs
+  visiblename: prs
+  version: 0.5.7
+  origversion: null
+  status: outdated
+  summary: Secure, fast & convenient password manager CLI using GPG and git to sync
+  maintainers:
+    - cole.mickens@gmail.com
+  licenses:
+    - LGPL-3.0-only
+    - GPL-3.0-only
 - repo: nix_unstable
   srcname: prs
   visiblename: prs
@@ -168,7 +215,7 @@
     - LGPL-3.0-only
     - GPL-3.0-only
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: prs
   binnames:
     - prs
@@ -181,7 +228,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: prs
   binnames:
     - prs
@@ -219,41 +266,6 @@
     - werdahias@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-9
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - misc
-- repo: scoop
-  subrepo: main
-  binname: prs
-  visiblename: prs
-  version: 0.5.1
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-3.0-only
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-3
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - universe/misc
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: prs
