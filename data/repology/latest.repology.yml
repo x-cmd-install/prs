@@ -1,25 +1,16 @@
-- repo: raspbian_testing
-  subrepo: main
+- repo: debian_13
+  subrepo: trixie/main
   srcname: prs
   binnames:
     - prs
   visiblename: prs
   version: 0.5.2
-  origversion: 0.5.2+dfsg-9
+  origversion: 0.5.2+dfsg-3
   status: outdated
   maintainers:
     - werdahias@debian.org
   categories:
     - misc
-- repo: scoop
-  subrepo: main
-  binname: prs
-  visiblename: prs
-  version: 0.5.1
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-3.0-only
 - repo: aur
   srcname: prs
   binname: prs
@@ -45,32 +36,6 @@
     - timvisee@aur
   licenses:
     - GPL3
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-3
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - universe/misc
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-3
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - misc
 - repo: debian_14
   subrepo: forky/main
   srcname: prs
@@ -215,7 +180,7 @@
     - LGPL-3.0-only
     - GPL-3.0-only
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: prs
   binnames:
     - prs
@@ -228,7 +193,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: prs
   binnames:
     - prs
@@ -266,6 +231,41 @@
     - werdahias@debian.org
   categories:
     - misc
+- repo: raspbian_testing
+  subrepo: main
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-9
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - misc
+- repo: scoop
+  subrepo: main
+  binname: prs
+  visiblename: prs
+  version: 0.5.1
+  origversion: null
+  status: outdated
+  licenses:
+    - GPL-3.0-only
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-3
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - universe/misc
 - repo: ubuntu_25_10
   subrepo: questing/universe
   srcname: prs
@@ -318,6 +318,31 @@
     - werdahias@debian.org
   categories:
     - universe/misc
+- repo: vaur
+  srcname: prs
+  binname: prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2-1
+  status: outdated
+  summary: Secure, fast & convenient password manager CLI using GPG and git to sync
+  maintainers:
+    - murlakatamenka@aur
+  licenses:
+    - GPL3
+- repo: vaur
+  srcname: prs-git
+  binname: prs-git
+  visiblename: prs-git
+  version: 0.5.0.r0.ga94a362
+  origversion: 0.5.0.r0.ga94a362-1
+  status: rolling
+  summary: Secure, fast & convenient password manager CLI using GPG and git to sync (git)
+  maintainers:
+    - orhun@aur
+    - timvisee@aur
+  licenses:
+    - GPL3
 - repo: void_x86_64
   subrepo: x86_64
   srcname: prs
