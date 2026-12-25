@@ -1,11 +1,18 @@
-- repo: debian_13
-  subrepo: trixie/main
+- repo: homebrew
+  srcname: prs
+  visiblename: prs
+  version: 0.5.9
+  origversion: null
+  status: newest
+  summary: Secure, fast & convenient password manager CLI with GPG & git sync
+- repo: kali_rolling
+  subrepo: main
   srcname: prs
   binnames:
     - prs
   visiblename: prs
   version: 0.5.2
-  origversion: 0.5.2+dfsg-3
+  origversion: 0.5.2+dfsg-9
   status: outdated
   maintainers:
     - werdahias@debian.org
@@ -36,6 +43,19 @@
     - timvisee@aur
   licenses:
     - GPL3
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-3
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - misc
 - repo: debian_14
   subrepo: forky/main
   srcname: prs
@@ -64,26 +84,6 @@
     - misc
 - repo: devuan_unstable
   subrepo: unstable/main
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-9
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - misc
-- repo: homebrew
-  srcname: prs
-  visiblename: prs
-  version: 0.5.9
-  origversion: null
-  status: newest
-  summary: Secure, fast & convenient password manager CLI with GPG & git sync
-- repo: kali_rolling
-  subrepo: main
   srcname: prs
   binnames:
     - prs
@@ -180,7 +180,7 @@
     - LGPL-3.0-only
     - GPL-3.0-only
 - repo: parrot
-  subrepo: parrot/main
+  subrepo: parrot-updates/main
   srcname: prs
   binnames:
     - prs
@@ -193,7 +193,7 @@
   categories:
     - misc
 - repo: parrot
-  subrepo: parrot-updates/main
+  subrepo: parrot/main
   srcname: prs
   binnames:
     - prs
