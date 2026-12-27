@@ -1,11 +1,92 @@
-- repo: homebrew
+- repo: ubuntu_25_10
+  subrepo: questing/universe
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-5
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_04
+  subrepo: resolute/universe
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-7
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_26_10
+  subrepo: stonking/universe
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-9
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - universe/misc
+- repo: ubuntu_27_04
+  subrepo: tenacious/universe
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-9
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - universe/misc
+- repo: nix_stable_24_05
   srcname: prs
   visiblename: prs
-  version: 0.5.9
+  version: 0.5.1
   origversion: null
-  status: newest
-  summary: Secure, fast & convenient password manager CLI with GPG & git sync
-- repo: kali_rolling
+  status: outdated
+  summary: Secure, fast & convenient password manager CLI using GPG and git to sync
+  maintainers:
+    - rschuetz17@gmail.com
+  licenses:
+    - LGPL-3.0-only
+    - GPL-3.0-only
+- repo: nix_stable_24_11
+  srcname: prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: null
+  status: outdated
+  summary: Secure, fast & convenient password manager CLI using GPG and git to sync
+  maintainers:
+    - rschuetz17@gmail.com
+  licenses:
+    - LGPL-3.0-only
+    - GPL-3.0-only
+- repo: nix_stable_25_05
+  srcname: prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: null
+  status: outdated
+  summary: Secure, fast & convenient password manager CLI using GPG and git to sync
+  maintainers:
+    - cole.mickens@gmail.com
+  licenses:
+    - LGPL-3.0-only
+    - GPL-3.0-only
+- repo: raspbian_testing
   subrepo: main
   srcname: prs
   binnames:
@@ -18,6 +99,28 @@
     - werdahias@debian.org
   categories:
     - misc
+- repo: scoop
+  subrepo: main
+  binname: prs
+  visiblename: prs
+  version: 0.5.1
+  origversion: null
+  status: outdated
+  licenses:
+    - GPL-3.0-only
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: prs
+  binnames:
+    - prs
+  visiblename: prs
+  version: 0.5.2
+  origversion: 0.5.2+dfsg-3
+  status: outdated
+  maintainers:
+    - werdahias@debian.org
+  categories:
+    - universe/misc
 - repo: aur
   srcname: prs
   binname: prs
@@ -56,19 +159,6 @@
     - werdahias@debian.org
   categories:
     - misc
-- repo: debian_14
-  subrepo: forky/main
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-9
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - misc
 - repo: debian_unstable
   subrepo: sid/main
   srcname: prs
@@ -95,42 +185,26 @@
     - werdahias@debian.org
   categories:
     - misc
-- repo: nix_stable_24_05
+- repo: homebrew
   srcname: prs
   visiblename: prs
-  version: 0.5.1
+  version: 0.5.9
   origversion: null
-  status: outdated
-  summary: Secure, fast & convenient password manager CLI using GPG and git to sync
-  maintainers:
-    - rschuetz17@gmail.com
-  licenses:
-    - LGPL-3.0-only
-    - GPL-3.0-only
-- repo: nix_stable_24_11
+  status: newest
+  summary: Secure, fast & convenient password manager CLI with GPG & git sync
+- repo: kali_rolling
+  subrepo: main
   srcname: prs
+  binnames:
+    - prs
   visiblename: prs
   version: 0.5.2
-  origversion: null
+  origversion: 0.5.2+dfsg-9
   status: outdated
-  summary: Secure, fast & convenient password manager CLI using GPG and git to sync
   maintainers:
-    - rschuetz17@gmail.com
-  licenses:
-    - LGPL-3.0-only
-    - GPL-3.0-only
-- repo: nix_stable_25_05
-  srcname: prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: null
-  status: outdated
-  summary: Secure, fast & convenient password manager CLI using GPG and git to sync
-  maintainers:
-    - cole.mickens@gmail.com
-  licenses:
-    - LGPL-3.0-only
-    - GPL-3.0-only
+    - werdahias@debian.org
+  categories:
+    - misc
 - repo: nix_stable_25_11
   srcname: prs
   visiblename: prs
@@ -231,93 +305,6 @@
     - werdahias@debian.org
   categories:
     - misc
-- repo: raspbian_testing
-  subrepo: main
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-9
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - misc
-- repo: scoop
-  subrepo: main
-  binname: prs
-  visiblename: prs
-  version: 0.5.1
-  origversion: null
-  status: outdated
-  licenses:
-    - GPL-3.0-only
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-3
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_25_10
-  subrepo: questing/universe
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-5
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_04
-  subrepo: resolute/universe
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-7
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_26_10
-  subrepo: stonking/universe
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-9
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - universe/misc
-- repo: ubuntu_27_04
-  subrepo: tenacious/universe
-  srcname: prs
-  binnames:
-    - prs
-  visiblename: prs
-  version: 0.5.2
-  origversion: 0.5.2+dfsg-9
-  status: outdated
-  maintainers:
-    - werdahias@debian.org
-  categories:
-    - universe/misc
 - repo: vaur
   srcname: prs
   binname: prs
